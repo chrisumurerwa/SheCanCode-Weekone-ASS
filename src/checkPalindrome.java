@@ -17,7 +17,7 @@ public class checkPalindrome {
         System.out.println("Original name: " + name);
         System.out.println("Reversed name: " + result);
 
-        if (name.toLowerCase().equals(result.toLowerCase())) {
+        if (name.equals(result)) {
             System.out.println("'" + name + "' is a palindrome!");
         } else {
             System.out.println("'" + name + "' is not a palindrome.");
