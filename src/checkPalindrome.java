@@ -11,7 +11,7 @@ public class checkPalindrome {
     }
 
     public static void main(String[] args) {
-        String name = "Level";
+        String name = "level";
         String result = reverse(name);
 
         System.out.println("Original name: " + name);
