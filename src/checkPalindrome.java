@@ -1,4 +1,4 @@
-public class Main {
+public class checkPalindrome {
 
     public static String reverse(String str) {
         String reversed = "";
